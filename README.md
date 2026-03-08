@@ -1,16 +1,77 @@
-# React + Vite
+# Color Palette Extractor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Minimal web app to extract beautiful color palettes from any image.
+No signup.
+No API.
+Just clean extraction.
 
-Currently, two official plugins are available:
+<img width="1919" height="976" alt="image" src="https://github.com/user-attachments/assets/ba9e1849-1fa5-4b0e-9898-2958cb720321" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://colorpalettextractor.netlify.app/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- **Drag & drop** or click to upload any image
+- Extract **3 to 12 colors** with adjustable slider
+- View colors in **HEX, RGB, or HSL** formats
+- **Click to copy** any color value to clipboard
+- Smart **median cut algorithm** for accurate palette extraction
+- **Vibrant color prioritization** (saturated colors rank higher)
+- Automatic **contrast detection** for readable text overlay
+- Live palette preview strip
+- Fully responsive (mobile-friendly)
+- Full keyboard accessibility
+- No authentication
+- No ads
+- No watermarks
+
+---
+
+## Tech Stack
+
+- React (Vite)
+- Canvas API (color extraction)
+- Vanilla CSS (Apple-inspired UI)
+- Vercel (static deploy)
+
+---
+
+## How It Works
+
+1. Drop or select any image file
+2. Colors are extracted instantly using the median cut algorithm
+3. Adjust the number of colors (3–12) with the slider
+4. Switch between HEX / RGB / HSL formats
+5. Click any color card to copy its value
+
+> All extraction happens client-side using Canvas. Nothing is uploaded.
+
+---
+
+## Privacy
+
+All processing happens **locally in your browser**.
+No data is sent to any server.
+Your images never leave your device.
+
+---
+
+## Installation
+
+```bash
+# Clone the repo
+git clone https://github.com/NipunKushwaha-web/Color-Palette-Extractor/
+
+# Install dependencies
+cd color-palette-extractor
+npm install
+
+# Run locally
+npm run dev
+```
